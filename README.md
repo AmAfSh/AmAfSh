@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Amin Afshar banner"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=640&lines=Building+production-grade+software;From+idea+to+production;AI-driven+platforms+%26+trading+engines;Enterprise+systems+%26+scalable+web+apps" alt="Typing animation"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=640&lines=Building+production-grade+software;From+idea+to+production;AI-driven+products+%26+agents;Enterprise+systems+%26+scalable+web+apps" alt="Typing animation"/></a>
 
 <br/><br/>
 
@@ -16,11 +16,11 @@
 
 ## 👋 About
 
-I design and ship **production-grade software**: from algorithmic trading engines and AI-driven platforms to enterprise resource planning systems.
+I design and ship **production-grade software** across three areas: **AI-driven products**, **full-stack web platforms** and **enterprise systems** such as ERP and SaaS billing.
 
-My work sits where **artificial intelligence**, **financial technology** and **scalable web architecture** meet. I focus on taking ideas all the way to reliable, real-world products.
+I focus on taking ideas all the way to reliable products: architecture, backend, frontend and the AI layer, end to end.
 
-Currently building at **Deep Node Limited**, where I architect full-stack solutions end to end.
+Currently building at **Deep Node Limited**, where I architect full-stack solutions from first design to production.
 
 <br/>
 
@@ -40,28 +40,6 @@ A members-only Telegram Mini App for a concierge purchasing service that sources
 </td>
 <td width="50%" valign="top">
 
-### 📊 Benex
-**AI-Powered Automated Trading System**
-
-An AI-based automated trading system I designed and continue to develop. It has a web app with a decision log and performance reporting, connects to OANDA as the broker, and is expanding into a Telegram Mini App.
-
-`Supabase` `Vercel` `OANDA API`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏭 EPP ERP
-**Enterprise Resource Planning System**
-
-A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution, trade pipeline tracking, inventory, invoicing and multi-channel import operations.
-
-`TypeScript` `Next.js` `Prisma` `PostgreSQL` `Vercel`
-
-</td>
-<td width="50%" valign="top">
-
 ### 🤖 Entralon Platform
 **Paid AI Agent Subscription System**
 
@@ -74,24 +52,22 @@ Client project for Entralon Group, a London and Dubai property tech company. A p
 <tr>
 <td width="50%" valign="top">
 
-### 📈 Amin MultiStrategy Bot V30
-**Algorithmic Forex Trading System**
+### 📊 Benex
+**AI Decision Platform**
 
-A conservative, multi-timeframe automated trading system for MetaTrader 5. It combines advanced technical analysis, risk management and real-time signal filtering.
+An AI-driven decision system I designed and continue to develop, including automated trading. It has a web app with decision logging, outcome tracking and performance reports, and is expanding into a Telegram Mini App.
 
-`MQL5` `MetaTrader 5`
-
-<a href="https://github.com/AmAfSh/Amin_MultiStrategy_Bot_V30"><img src="https://img.shields.io/badge/View_Repository-58a6ff?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
+`Supabase` `Vercel` `OANDA API`
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ NexoraTrade
-**Next-Gen Trading Engine**
+### 🏭 EPP ERP
+**Enterprise Resource Planning System**
 
-A trading system built around enhanced signal processing and execution strategies.
+A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution, trade pipeline tracking, inventory, invoicing and multi-channel import operations.
 
-`MQL5` `MetaTrader 5`
+`TypeScript` `Next.js` `Prisma` `PostgreSQL` `Vercel`
 
 </td>
 </tr>
@@ -103,11 +79,11 @@ A trading system built around enhanced signal processing and execution strategie
 
 <div align="center">
 
-| 🤖 AI & Automation | 💹 FinTech & Trading | 🌐 Web & Platforms | 🏗️ Systems & Data |
+| 🤖 AI Engineering | 🌐 Full-Stack Web | 🗄️ Backend & Data | 🏗️ Systems & Delivery |
 |:--:|:--:|:--:|:--:|
-| LLM integration | Algorithmic trading | Full-stack apps | Enterprise systems (ERP) |
-| AI agent platforms | Risk management | SaaS & billing | Relational data design |
-| Prompt & tool workflows | Signal processing | Admin dashboards | Automation pipelines |
+| LLM integration | Next.js & React | API & service design | Enterprise systems (ERP) |
+| AI agent platforms | TypeScript & Tailwind | PostgreSQL & Prisma | SaaS & subscription billing |
+| Prompt & tool workflows | Admin dashboards | Supabase & auth (SSO) | Automation pipelines |
 
 </div>
 
@@ -156,9 +132,9 @@ A trading system built around enhanced signal processing and execution strategie
 
 ## 🔭 Currently
 
-- 🏗️ Building full-stack platforms at Deep Node Limited
-- 🤖 Exploring AI-agnostic architectures for trading and agent products
-- 📊 Developing Benex's Telegram Mini App and performance reporting
+- 🏗️ Building full-stack platforms with AI features at Deep Node Limited
+- 🤖 Exploring AI agent architectures for products and internal tools
+- 📱 Developing Benex's Telegram Mini App and reporting features
 
 <br/>
 
