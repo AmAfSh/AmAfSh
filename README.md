@@ -1,8 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Amin Afshar banner"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Amin Afshar, AI Product Engineer"/>
+</picture>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=640&lines=Building+production-grade+software;From+idea+to+production;AI-driven+products+%26+agents;Enterprise+systems+%26+scalable+web+apps" alt="Typing animation"/></a>
+<br/><br/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=720&lines=Building+production-grade+software;From+idea+to+production;AI-driven+products+%26+agents;Enterprise+systems+%26+scalable+web+apps" alt="Typing animation"/></a>
 
 <br/><br/>
 
@@ -12,7 +17,7 @@
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 👋 About
 
@@ -22,13 +27,15 @@ I focus on taking ideas all the way to reliable products: architecture, backend,
 
 Currently building at **Deep Node Limited**, where I architect full-stack solutions from first design to production.
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
+
+<img src="assets/thumb-opulent.svg" width="100%" alt="Opulent Avenue project card"/>
 
 ### 💎 Opulent Avenue
 **Members-Only Luxury Fashion Telegram Mini App**
@@ -39,6 +46,8 @@ A members-only Telegram Mini App for a concierge purchasing service that sources
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/thumb-entralon.svg" width="100%" alt="Entralon Platform project card"/>
 
 ### 🤖 Entralon Platform
 **Paid AI Agent Subscription System**
@@ -52,6 +61,8 @@ Client project for Entralon Group, a London and Dubai property tech company. A p
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/thumb-benex.svg" width="100%" alt="Benex project card"/>
+
 ### 📊 Benex
 **AI Decision Platform**
 
@@ -61,6 +72,8 @@ An AI-driven decision system I designed and continue to develop, including autom
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/thumb-epp.svg" width="100%" alt="EPP ERP project card"/>
 
 ### 🏭 EPP ERP
 **Enterprise Resource Planning System**
@@ -75,6 +88,8 @@ A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution,
 
 <br/>
 
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## 🧠 Expertise
 
 <div align="center">
@@ -88,6 +103,8 @@ A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution,
 </div>
 
 <br/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -130,6 +147,8 @@ A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution,
 
 <br/>
 
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## 🔭 Currently
 
 - 🏗️ Building full-stack platforms with AI features at Deep Node Limited
@@ -138,30 +157,24 @@ A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution,
 
 <br/>
 
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AmAfSh&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-&nbsp;&nbsp;
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=AmAfSh&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=6e7681" alt="GitHub Streak"/>
 
 </div>
 
 <br/>
 
----
-
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=AmAfSh&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="assets/footer.svg" width="100%" alt="Let's build something that works"/>
 
 <br/><br/>
 
-```
-Building software that moves from idea to production.
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=120&section=footer" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=AmAfSh&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
