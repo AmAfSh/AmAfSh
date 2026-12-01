@@ -6,8 +6,8 @@
   <rect width="800" height="400" rx="18" fill="url(#bg)"/>
   <rect width="800" height="400" rx="18" fill="url(#grid)"/>
   <text x="56" y="118" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#f5f0e6">Opulent Avenue</text>
-  <text x="56" y="156" font-family="Menlo, Consolas, monospace" font-size="18" fill="#c9a54b">members-only luxury · Telegram Mini App</text>
-  <text x="56" y="340" font-family="Menlo, Consolas, monospace" font-size="14" fill="#f5f0e6" fill-opacity="0.7">CONCIERGE · MEMBERS ONLY</text>
+  <text x="56" y="156" font-family="Menlo, Consolas, monospace" font-size="18" fill="#c9a54b">members-only luxury</text>
+  <text x="56" y="340" font-family="Menlo, Consolas, monospace" font-size="14" fill="#f5f0e6" fill-opacity="0.7">TELEGRAM MINI APP · CONCIERGE</text>
   <rect x="470" y="60" width="270" height="280" rx="22" fill="#141414" stroke="#c9a54b" stroke-opacity="0.5" stroke-width="2"/>
   <rect x="492" y="86" width="226" height="40" rx="10" fill="#c9a54b" fill-opacity="0.22"/>
   <rect x="492" y="142" width="226" height="56" rx="10" fill="#c9a54b" fill-opacity="0.12"/>
