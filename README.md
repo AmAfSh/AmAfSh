@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=120&section=header" width="100%"/>
 
-# Amin Afsharnejad
+# Amin Afshar
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=AI+Product+Engineer;Autonomous+Trading+Systems+Architect;Enterprise+Software+Builder;Full-Stack+%26+Systems+Developer)](https://git.io/typing-svg)
 
@@ -23,26 +23,74 @@ Currently building at **Deep Node Limited**, where I architect full-stack soluti
 
 <br/>
 
-## What I Build
+## Projects I'm Building
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### AI & Intelligent Systems
-Autonomous agents, ML-integrated applications, and intelligent automation pipelines that solve real business problems at scale.
+### 🏠 Opulent Avenues
+**Property & Real Estate Platform**
 
-</td>
-<td width="33%" valign="top">
+Full-stack admin platform for a UK property company — property management, client onboarding, and operational workflows built for scale.
 
-### Algorithmic Trading
-Multi-strategy trading systems with advanced risk management, real-time signal processing, and multi-timeframe technical analysis.
+`TypeScript` `Next.js` `React` `PostgreSQL` `Tailwind CSS`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### Enterprise Platforms
-Full-stack ERP systems, SaaS products, and business process automation — designed for reliability and growth.
+### 📊 Benex
+**AI-Powered Trading Platform**
+
+AI-agnostic trading system — connect any LLM (GPT-4, Claude, Gemini) as the brain, trade via OANDA with real-time charts, risk management, and Telegram integration.
+
+`TypeScript` `Next.js` `OpenAI` `Claude` `OANDA API`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏭 EPP ERP
+**Enterprise Resource Planning System**
+
+Full ERP for Ervin Pardaz Part — IT equipment import & distribution management, trade pipeline tracking, inventory, invoicing, and multi-channel import operations.
+
+`TypeScript` `Next.js` `Prisma` `PostgreSQL` `Vercel`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Entralon Platform
+**AI Agent Subscription Platform**
+
+SaaS platform for AI agent subscriptions — user management, billing, agent deployment, and analytics dashboard.
+
+`Next.js` `Supabase` `Stripe` `TypeScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 Amin MultiStrategy Bot V30
+**Algorithmic Forex Trading System**
+
+A conservative, multi-timeframe automated trading system for MetaTrader 5 — advanced technical analysis, risk management, and real-time signal filtering for forex markets.
+
+`MQL5` `MetaTrader 5` — ⭐ 7 · 🍴 4
+
+<a href="https://github.com/AmAfSh/Amin_MultiStrategy_Bot_V30"><img src="https://img.shields.io/badge/View_Repository-58a6ff?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ NexoraTrade
+**Next-Gen Trading Engine**
+
+Advanced trading system with enhanced signal processing and execution strategies.
+
+`MQL5` `MetaTrader 5`
 
 </td>
 </tr>
@@ -73,6 +121,7 @@ Full-stack ERP systems, SaaS products, and business process automation — desig
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 **AI & ML**
 
@@ -82,6 +131,7 @@ Full-stack ERP systems, SaaS products, and business process automation — desig
 **Infrastructure**
 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
@@ -96,22 +146,6 @@ Full-stack ERP systems, SaaS products, and business process automation — desig
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=AmAfSh&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
 &nbsp;&nbsp;
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=AmAfSh&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=6e7681" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmAfSh&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&area_color=58a6ff&hide_border=true" width="95%" alt="Activity Graph"/>
-
-</div>
-
-<br/>
-
-## Featured Work
-
-<div align="center">
-
-<a href="https://github.com/AmAfSh/Amin_MultiStrategy_Bot_V30">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AmAfSh&repo=Amin_MultiStrategy_Bot_V30&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Trading Bot"/>
-</a>
 
 </div>
 
