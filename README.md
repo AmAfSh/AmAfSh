@@ -1,29 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=120&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=160&section=header&text=Amin%20Afshar&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=AI%20Product%20Engineer%20%7C%20Full-Stack%20%26%20Trading%20Systems&descAlignY=60&descSize=18" width="100%"/>
 
-# Amin Afshar
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=640&lines=Building+production-grade+software;From+idea+to+production;AI-driven+platforms+%26+trading+engines;Enterprise+systems+%26+scalable+web+apps" alt="Typing animation"/></a>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=AI+Product+Engineer;Autonomous+Trading+Systems+Architect;Enterprise+Software+Builder;Full-Stack+%26+Systems+Developer)](https://git.io/typing-svg)
-
-<br/>
+<br/><br/>
 
 <a href="https://github.com/AmAfSh"><img src="https://img.shields.io/badge/Deep_Node_Limited-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Company"/></a>
 <a href="https://github.com/AmAfSh"><img src="https://img.shields.io/badge/London,_UK-0d1117?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/></a>
+<a href="https://github.com/AmAfSh"><img src="https://img.shields.io/badge/Open_to-Collaboration-0d1117?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to collaboration"/></a>
 
 </div>
 
 <br/>
 
-## About
+## 👋 About
 
-I design and ship production-grade software — from algorithmic trading engines and AI-driven platforms to enterprise resource planning systems. My work sits at the intersection of **artificial intelligence**, **financial technology**, and **scalable web architecture**.
+I design and ship **production-grade software**: from algorithmic trading engines and AI-driven platforms to enterprise resource planning systems.
 
-Currently building at **Deep Node Limited**, where I architect full-stack solutions that move from idea to production.
+My work sits where **artificial intelligence**, **financial technology** and **scalable web architecture** meet. I focus on taking ideas all the way to reliable, real-world products.
+
+Currently building at **Deep Node Limited**, where I architect full-stack solutions end to end.
 
 <br/>
 
-## Projects I'm Building
+## 🚀 Featured Work
 
 <table>
 <tr>
@@ -32,7 +33,7 @@ Currently building at **Deep Node Limited**, where I architect full-stack soluti
 ### 🏠 Opulent Avenues
 **Property & Real Estate Platform**
 
-Full-stack admin platform for a UK property company — property management, client onboarding, and operational workflows built for scale.
+Full-stack admin platform for a UK property company: property management, client onboarding and operational workflows, built to scale.
 
 `TypeScript` `Next.js` `React` `PostgreSQL` `Tailwind CSS`
 
@@ -42,7 +43,7 @@ Full-stack admin platform for a UK property company — property management, cli
 ### 📊 Benex
 **AI-Powered Trading Platform**
 
-AI-agnostic trading system — connect any LLM (GPT-4, Claude, Gemini) as the brain, trade via OANDA with real-time charts, risk management, and Telegram integration.
+An AI-agnostic trading system. Connect any LLM (GPT-4, Claude, Gemini) as the decision engine and trade via OANDA, with real-time charts, risk management and Telegram integration.
 
 `TypeScript` `Next.js` `OpenAI` `Claude` `OANDA API`
 
@@ -54,7 +55,7 @@ AI-agnostic trading system — connect any LLM (GPT-4, Claude, Gemini) as the br
 ### 🏭 EPP ERP
 **Enterprise Resource Planning System**
 
-Full ERP for Ervin Pardaz Part — IT equipment import & distribution management, trade pipeline tracking, inventory, invoicing, and multi-channel import operations.
+A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution, trade pipeline tracking, inventory, invoicing and multi-channel import operations.
 
 `TypeScript` `Next.js` `Prisma` `PostgreSQL` `Vercel`
 
@@ -64,7 +65,7 @@ Full ERP for Ervin Pardaz Part — IT equipment import & distribution management
 ### 🤖 Entralon Platform
 **AI Agent Subscription Platform**
 
-SaaS platform for AI agent subscriptions — user management, billing, agent deployment, and analytics dashboard.
+A SaaS platform for subscribing to AI agents, with user management, billing, agent deployment and an analytics dashboard.
 
 `Next.js` `Supabase` `Stripe` `TypeScript`
 
@@ -76,9 +77,9 @@ SaaS platform for AI agent subscriptions — user management, billing, agent dep
 ### 📈 Amin MultiStrategy Bot V30
 **Algorithmic Forex Trading System**
 
-A conservative, multi-timeframe automated trading system for MetaTrader 5 — advanced technical analysis, risk management, and real-time signal filtering for forex markets.
+A conservative, multi-timeframe automated trading system for MetaTrader 5. It combines advanced technical analysis, risk management and real-time signal filtering.
 
-`MQL5` `MetaTrader 5` — ⭐ 7 · 🍴 4
+`MQL5` `MetaTrader 5`
 
 <a href="https://github.com/AmAfSh/Amin_MultiStrategy_Bot_V30"><img src="https://img.shields.io/badge/View_Repository-58a6ff?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
 
@@ -88,7 +89,7 @@ A conservative, multi-timeframe automated trading system for MetaTrader 5 — ad
 ### ⚡ NexoraTrade
 **Next-Gen Trading Engine**
 
-Advanced trading system with enhanced signal processing and execution strategies.
+A trading system built around enhanced signal processing and execution strategies.
 
 `MQL5` `MetaTrader 5`
 
@@ -98,7 +99,21 @@ Advanced trading system with enhanced signal processing and execution strategies
 
 <br/>
 
-## Tech Stack
+## 🧠 Expertise
+
+<div align="center">
+
+| 🤖 AI & Automation | 💹 FinTech & Trading | 🌐 Web & Platforms | 🏗️ Systems & Data |
+|:--:|:--:|:--:|:--:|
+| LLM integration | Algorithmic trading | Full-stack apps | Enterprise systems (ERP) |
+| AI agent platforms | Risk management | SaaS & billing | Relational data design |
+| Prompt & tool workflows | Signal processing | Admin dashboards | Automation pipelines |
+
+</div>
+
+<br/>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -109,7 +124,7 @@ Advanced trading system with enhanced signal processing and execution strategies
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MQL5](https://img.shields.io/badge/MQL5-4A76A8?style=for-the-badge&logo=metaquotes&logoColor=white)
 
-**Frontend & UI**
+**Frontend**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -123,15 +138,15 @@ Advanced trading system with enhanced signal processing and execution strategies
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-**AI & ML**
+**AI & Integrations**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Anthropic_Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
-**Infrastructure**
+**Infrastructure & Workflow**
 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
@@ -139,7 +154,15 @@ Advanced trading system with enhanced signal processing and execution strategies
 
 <br/>
 
-## GitHub Analytics
+## 🔭 Currently
+
+- 🏗️ Building full-stack platforms at Deep Node Limited
+- 🤖 Exploring AI-agnostic architectures for trading and agent products
+- 📈 Refining automated trading strategies and risk controls
+
+<br/>
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
