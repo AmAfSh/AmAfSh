@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=120&section=header" width="100%"/>
-
-<h1>Amin Afshar</h1>
+<img src="assets/banner.svg" width="100%" alt="Amin Afshar banner"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=640&lines=Building+production-grade+software;From+idea+to+production;AI-driven+platforms+%26+trading+engines;Enterprise+systems+%26+scalable+web+apps" alt="Typing animation"/></a>
 
