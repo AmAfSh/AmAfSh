@@ -32,22 +32,22 @@ Currently building at **Deep Node Limited**, where I architect full-stack soluti
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 Opulent Avenues
-**Property & Real Estate Platform**
+### 💎 Opulent Avenue
+**Members-Only Luxury Fashion Telegram Mini App**
 
-Full-stack admin platform for a UK property company: property management, client onboarding and operational workflows, built to scale.
+A members-only Telegram Mini App for a concierge purchasing service that sources luxury fashion from retailers in London and globally. Includes a referral and rewards system and a content pipeline for Instagram Stories.
 
-`TypeScript` `Next.js` `React` `PostgreSQL` `Tailwind CSS`
+`Telegram Mini App` `Python` `Pillow`
 
 </td>
 <td width="50%" valign="top">
 
 ### 📊 Benex
-**AI-Powered Trading Platform**
+**AI-Powered Automated Trading System**
 
-An AI-agnostic trading system. Connect any LLM (GPT-4, Claude, Gemini) as the decision engine and trade via OANDA, with real-time charts, risk management and Telegram integration.
+An AI-based automated trading system I designed and continue to develop. It has a web app with a decision log and performance reporting, connects to OANDA as the broker, and is expanding into a Telegram Mini App.
 
-`TypeScript` `Next.js` `OpenAI` `Claude` `OANDA API`
+`Supabase` `Vercel` `OANDA API`
 
 </td>
 </tr>
@@ -65,11 +65,11 @@ A full ERP for Ervin Pardaz Part, covering IT equipment import and distribution,
 <td width="50%" valign="top">
 
 ### 🤖 Entralon Platform
-**AI Agent Subscription Platform**
+**Paid AI Agent Subscription System**
 
-A SaaS platform for subscribing to AI agents, with user management, billing, agent deployment and an analytics dashboard.
+Client project for Entralon Group, a London and Dubai property tech company. A paid agent subscription system with Stripe billing, CRM, SSO, VoIP and academy features.
 
-`Next.js` `Supabase` `Stripe` `TypeScript`
+`Stripe` `CRM` `SSO` `VoIP`
 
 </td>
 </tr>
@@ -160,7 +160,7 @@ A trading system built around enhanced signal processing and execution strategie
 
 - 🏗️ Building full-stack platforms at Deep Node Limited
 - 🤖 Exploring AI-agnostic architectures for trading and agent products
-- 📈 Refining automated trading strategies and risk controls
+- 📊 Developing Benex's Telegram Mini App and performance reporting
 
 <br/>
 
